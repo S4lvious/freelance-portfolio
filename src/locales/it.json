@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "Home",
+    "advantages": "Vantaggi",
+    "projects": "Progetti",
+    "contact": "Contatti",
+    "book_call": "Prenota"
+  },
+  "hero": {
+    "badge": "Disponibile per progetti Freelance",
+    "title_1": "Costruisco",
+    "title_2": "capolavori digitali.",
+    "subtitle": "Sono uno sviluppatore software freelance specializzato in tecnologie web moderne. Trasformo problemi complessi in soluzioni eleganti e user-centriche.",
+    "view_projects": "Vedi Progetti",
+    "contact_me": "Contattami"
+  },
+  "advantages": {
+    "title": "Perché lavorare con me?",
+    "subtitle": "Porto molto più che semplici competenze di codifica. Fornisco una soluzione digitale completa su misura per i tuoi obiettivi di business.",
+    "fast_delivery": "Consegna Veloce",
+    "fast_delivery_desc": "Valuto il tuo tempo. Aspettati prototipi rapidi e consegne puntuali senza compromettere la qualità.",
+    "clean_code": "Codice Pulito",
+    "clean_code_desc": "Codice mantenibile, scalabile e senza bug che aderisce alle migliori pratiche del settore.",
+    "high_perf": "Alte Prestazioni",
+    "high_perf_desc": "Ottimizzato per velocità e SEO. Costruisco applicazioni web velocissime che si posizionano bene.",
+    "support": "Supporto 24/7",
+    "support_desc": "Comunicazione affidabile e supporto post-lancio per garantire che il tuo prodotto funzioni senza intoppi."
+  },
+  "projects": {
+    "title": "Progetti in Evidenza",
+    "subtitle": "Una selezione dei miei lavori recenti, da complesse applicazioni web a bellissime landing page."
+  },
+  "contact": {
+    "description": "Descrivi brevemente il tuo progetto e ti contatterò appena possibile.",
+    "title": "Lavoriamo Insieme",
+    "subtitle": "Pronto a iniziare il tuo prossimo progetto? Prenota una consulenza o lascia un messaggio.",
+    "name": "Nome",
+    "email": "Email",
+    "phone": "Telefono",
+    "date": "Data Preferita",
+    "message": "Messaggio (Opzionale)",
+    "send": "Invia Messaggio",
+    "book": "Prenota Appuntamento",
+    "consultation_title": "Prenota Consulenza Gratuita",
+    "consultation_desc": "Non sai da dove iniziare? Facciamo una chiacchierata di 15 minuti per discutere la tua idea.",
+    "schedule": "Programma Chiamata",
+    "direct_contact": "Info Contatto",
+    "why_book": "Perché Prenotare?",
+    "why_book_desc": "• Discuti i requisiti del progetto.<br/>• Ottieni una stima dei costi preliminare.<br/>• Rivedi tempistiche e milestone.<br/>• Nessun obbligo, 100% gratuito.",
+    "success": "Richiesta di prenotazione inviata con successo!",
+    "error": "Qualcosa è andato storto. Riprova."
+  }
+}

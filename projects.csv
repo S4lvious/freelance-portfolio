@@ -1,0 +1,4 @@
+title,description,image_url,tags,live_url,repo_url
+E-Commerce Dashboard,"A comprehensive dashboard for managing products, orders, and customer analytics.","https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800","{""React"",""Tailwind"",""Recharts""}","#","#"
+SaaS Landing Page,"High-converting landing page with modern animations and fast load times.","https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800","{""Next.js"",""Framer Motion"",""Stripe""}","#","#"
+AI Content Generator,"An AI-powered application that helps users generate blog posts and social media captions.","https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800","{""OpenAI API"",""React"",""Node.js""}","#","#"

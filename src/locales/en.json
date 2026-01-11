@@ -1,0 +1,53 @@
+{
+  "nav": {
+    "home": "Home",
+    "advantages": "Advantages",
+    "projects": "Projects",
+    "contact": "Contact",
+    "book_call": "Book Call"
+  },
+  "hero": {
+    "badge": "Available for Freelance Projects",
+    "title_1": "Building Digital",
+    "title_2": "masterpieces.",
+    "subtitle": "I'm a freelance software developer specializing in modern web technologies. I turn complex problems into elegant, user-centric solutions.",
+    "view_projects": "View Projects",
+    "contact_me": "Contact Me"
+  },
+  "advantages": {
+    "title": "Why Work With Me?",
+    "subtitle": "I bring more than just coding skills to the table. I provide a complete digital solution tailored to your business goals.",
+    "fast_delivery": "Fast Delivery",
+    "fast_delivery_desc": "I value your time. Expect rapid prototypes and timely delivery without compromising quality.",
+    "clean_code": "Clean Code",
+    "clean_code_desc": "Maintainable, scalable, and bug-free code that adheres to industry best practices.",
+    "high_perf": "High Performance",
+    "high_perf_desc": "Optimized for speed and SEO. I build lightning-fast web applications that rank well.",
+    "support": "24/7 Support",
+    "support_desc": "Reliable communication and post-launch support to ensure your product runs smoothly."
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "A selection of my recent work, ranging from complex web applications to beautiful landing pages."
+  },
+  "contact": {
+    "description": "Briefly describe your project and I'll get back to you as soon as possible.",
+    "title": "Let's Work Together",
+    "subtitle": "Ready to start your next project? Book a consultation or leave a message.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "date": "Preferred Date",
+    "message": "Message (Optional)",
+    "send": "Send Message",
+    "book": "Book Appointment",
+    "consultation_title": "Book a Free Consultation",
+    "consultation_desc": "Not sure where to start? Let's have a 15-minute chat to discuss your idea and how I can help.",
+    "schedule": "Schedule Call",
+    "direct_contact": "Contact Info",
+    "why_book": "Why Book a Call?",
+    "why_book_desc": "• Discuss your project requirements.<br/>• Get a preliminary cost estimate.<br/>• Review timeline and milestones.<br/>• No obligation, 100% free.",
+    "success": "Booking request sent successfully!",
+    "error": "Something went wrong. Please try again."
+  }
+}
