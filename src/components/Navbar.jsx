@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Code, Menu, X, Globe } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
-const Navbar = () => {
+const Navbar = ({ onOpenBooking }) => {
     const [isOpen, setIsOpen] = useState(false);
     const [scrolled, setScrolled] = useState(false);
     const { t, i18n } = useTranslation();
@@ -64,9 +64,12 @@ const Navbar = () => {
                         </button>
                     </div>
 
-                    <a href="#book" className="px-5 py-2 rounded-full bg-neon-blue/10 text-neon-blue hover:bg-neon-blue hover:text-white transition-all text-sm font-semibold border border-neon-blue/20">
+                    <button
+                        onClick={onOpenBooking}
+                        className="px-5 py-2 rounded-full bg-neon-blue/10 text-neon-blue hover:bg-neon-blue hover:text-white transition-all text-sm font-semibold border border-neon-blue/20"
+                    >
                         {t('nav.book_call')}
-                    </a>
+                    </button>
                 </div>
 
                 {/* Mobile Menu Button */}
@@ -92,6 +95,12 @@ const Navbar = () => {
                             {link.name}
                         </a>
                     ))}
+                    <button
+                        onClick={() => { onOpenBooking(); setIsOpen(false); }}
+                        className="w-full py-2 rounded-lg bg-neon-blue/10 text-neon-blue hover:bg-neon-blue hover:text-white text-center font-semibold"
+                    >
+                        {t('nav.book_call')}
+                    </button>
                     <div className="flex items-center gap-4 py-2 border-t border-slate-800 mt-2 pt-4">
                         <Globe size={18} className="text-slate-400" />
                         <button onClick={() => changeLanguage('en')} className={i18n.language === 'en' ? 'text-neon-blue' : 'text-slate-300'}>English</button>
